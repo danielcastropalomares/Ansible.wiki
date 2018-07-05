@@ -1,2 +1,2 @@
 Welcome to the Ansible wiki!
-[ test page ]
+[[test2]]
