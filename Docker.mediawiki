@@ -9,9 +9,9 @@ docker pull mysql
 
 Listar imágenes de docker instaladas:
 <pre>
-docker images`
-REPOSITORY          TAG                 IMAGE ID            CREATED             SIZE`
-mysql               latest              29e0ae3b69b9        12 days ago         484MB`
+docker images
+REPOSITORY          TAG                 IMAGE ID            CREATED             SIZE
+mysql               latest              29e0ae3b69b9        12 days ago         484MB
 </pre>
 Una vez descargado la imagen, podemos iniciar tantas instancias de esa imagen como queramos con el comando "docker run", con el parametro --name le indicaremos un nombre único a esa instancia:
 <pre>
@@ -26,7 +26,7 @@ b9e0abe09be2        29e0ae3b69b9        "docker-entrypoint.s…"   About a minut
 
 Conectarse al container:
 <pre>
-docker exec -it b9e0abe09be2 /bin/bash`
+docker exec -it b9e0abe09be2 /bin/bash
 </pre>
 Consultar la IP de un container:
 <pre>
