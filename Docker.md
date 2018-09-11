@@ -12,7 +12,7 @@ Listar imágenes de docker instaladas:
 
 `REPOSITORY          TAG                 IMAGE ID            CREATED             SIZE`
 
-`mysql               latest              29e0ae3b69b9        12 days ago         484MB``
+`mysql               latest              29e0ae3b69b9        12 days ago         484MB`
 
 Una vez descargado la imagen, podemos iniciar tantas instancias de esa imagen como queramos con el comando "docker run", con el parametro --name le indicaremos un nombre único a esa instancia:
 
