@@ -1,3 +1,5 @@
+# Introducción
+
 Antes de iniciar un container necesitaremos la imagen del container, para esto la descargaremos con el comando pull:
 
 Descargar la imagen de docker:
