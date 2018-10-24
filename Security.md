@@ -14,5 +14,5 @@ Obtener información de un dominio desde diferentes motores de búsqueda:
 
 Mostrar toda la información posible de un dominio:
 
-`dnsenum --enum test.com``
+`dnsenum --enum test.com`
 
