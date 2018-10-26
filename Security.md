@@ -16,3 +16,12 @@ Mostrar toda la información posible de un dominio:
 
 `dnsenum --enum test.com`
 
+# Nikto
+
+
+Vulnerabilidades web
+
+` nikto -host x.x.x.x`
+
+
+
