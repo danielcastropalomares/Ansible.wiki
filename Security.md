@@ -28,3 +28,7 @@ Vulnerabilidades web
 ` nmap -sV x.x.x.x -oX result.xml`
 `searchsploit -x --nmap result.xml`
 
+# Pentesting
+
+En este apartado se detallara el procedimiento aplicado para realizar el pentesting en cada VM:
+[[VM Lampiao - Drupal 32 bits]]
